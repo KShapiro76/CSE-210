@@ -1,0 +1,45 @@
+Name: Chiron Dimclaw
+Description: Tabaxi Cleric of Twilight
+Base Max HP: 168
+Actual Max HP: 168
+Temporary HP: 0
+Current HP: 168
+Spell Slots:
+Level 1: 4/4
+Level 2: 3/3
+Level 3: 3/3
+Level 4: 3/3
+Level 5: 3/3
+Level 6: 2/2
+Level 7: 2/2
+Level 8: 1/1
+Level 9: 1/1
+
+Hit Die: 20 out of 20d8
+Ability Name: Channel Divinity
+     Description: Turn Undead or Twilight Sanctuary
+     Uses: 3/3 -> Recharges: 3 every Short or Long Rest
+Ability Name: Divine Intervention
+     Description: Call upon the diety to intervene.
+     Uses: 1/1 -> Recharges: 1 every Day (At Dawn)
+Ability Name: Eyes of Night
+     Description: Share Eyes of Night with up to 5 willing creatures within 10 feet.
+     Uses: 1/1 -> Recharges: 1 every Long Rest
+Ability Name: Steps of Night
+     Description: Gain flight speed for 1 minute.
+     Uses: 6/6 -> Recharges: 6 every Long Rest
+Ability Name: Cloud Strike
+     Description: Deal thunder damage and gain invisibility from target
+     Uses: 6/6 -> Recharges: 6 every Long Rest
+Ability Name: Cloudy Escape
+     Description: Gain resistance to instance of damage and teleport.
+     Uses: 6/6 -> Recharges: 6 every Long Rest
+Ability Name: Detect Thoughts
+     Description: Cast detect thoughts once without components.
+     Uses: 1/1 -> Recharges: 1 every Long Rest
+Ability Name: Horn of Valhalla(Brass)
+     Description: Summon 3d4+3 berserkers
+     Uses: 1/1 -> Recharges: 1 every Day (At Dawn)
+Ability Name: Enspelled Staff (Mass Cure Wounds)
+     Description: A staff enspelled with Mass Cure Wounds
+     Uses: 6/6 -> Recharges: 1d6 every Day (At Dawn)
