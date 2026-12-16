@@ -10,8 +10,6 @@ public class Session : BasicForm
     {
         string projectFolder = Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "../../../.."));
         string FilePath = Path.Combine(projectFolder, "FinalProject" ,"Characters");
-        Console.WriteLine(projectFolder);
-        Console.WriteLine(FilePath);
         Directory.CreateDirectory(FilePath); // Ensure the directory exists
         foreach (string file in Directory.GetFiles(FilePath, "*.txt"))
         {
